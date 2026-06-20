@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Azmain Siyam</h1>
-<h3 align="center">Aspiring Software Engineer from Bangladesh</h3>
+<h3 align="center">Aspiring Software Engineer </h3>
 
 <p align="center">
 🎓 B.Sc. in CSE <br>
